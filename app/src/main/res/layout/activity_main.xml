@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 1 - el ecran principale :filter el fou9 w ta7to el list -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- 2 - checkbox bech tdhaharlk ken eli dispo -->
+    <CheckBox
+        android:id="@+id/cbDisponibles"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:text="Afficher uniquement les disponibles"
+        android:textSize="16sp" />
+
+    <!-- 3 - list mt3 les experts -->
+    <ListView
+        android:id="@+id/listViewExperts"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+</LinearLayout>
