@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- l'écran eli fiha les detail mt3 el expert -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- tartib el expert fi lista : Intervenant n°4 sur 12) -->
+        <TextView
+            android:id="@+id/tvRang"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Intervenant n°1 sur 12"
+            android:textSize="16sp" />
+
+        <!-- icon mt3 specialité -->
+        <ImageView
+            android:id="@+id/ivIconeDetail"
+            android:layout_width="96dp"
+            android:layout_height="96dp"
+            android:layout_marginTop="16dp"
+            android:contentDescription="Icone"
+            android:src="@drawable/ic_key" />
+
+        <!--nom w specialité-->
+        <TextView
+            android:id="@+id/tvNomDetail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Nom"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvSpecialiteDetail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Spécialité"
+            android:textSize="18sp" />
+
+        <!-- prix w diponibilité w nb tell w email -->
+        <TextView
+            android:id="@+id/tvTarifDetail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="Tarif"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tvDisponibiliteDetail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Disponibilité"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvTelephoneDetail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Téléphone"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/tvEmailDetail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Email"
+            android:textSize="16sp" />
+
+        <!-- les trois buttons : ki totlb (apple)w localisation w button devis-->
+        <Button
+            android:id="@+id/btnAppeler"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="Appeler" />
+
+        <Button
+            android:id="@+id/btnLocaliser"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Localiser" />
+
+        <Button
+            android:id="@+id/btnDevis"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Demander un devis" />
+    </LinearLayout>
+</ScrollView>
